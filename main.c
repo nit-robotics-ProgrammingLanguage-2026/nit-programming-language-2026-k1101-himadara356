@@ -15,10 +15,12 @@ if(i%j==0){
 break;             
 }
 }
-if(j==1){   
+if(j==1)
+{   
     k = k + 1;
 }
 
 printf("%d" ,k);
+}
     return 0;
 }
